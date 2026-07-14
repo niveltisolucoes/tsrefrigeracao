@@ -30,7 +30,7 @@ export function Hero() {
           <div className="absolute -left-6 -top-7 hidden size-24 rotate-12 rounded-3xl border border-cyan-200 bg-white/60 lg:block" />
           <div className="absolute -bottom-7 -right-7 size-40 rounded-full border border-blue-200/70" />
           <div className="hero-image relative aspect-[1.02] overflow-hidden rounded-[2.25rem] border-[6px] border-white shadow-[0_30px_70px_rgba(18,74,130,.22)]">
-            <img src="/images/hero-technician.png" alt="Técnico especializado realizando manutenção em ar-condicionado split" className="h-full w-full object-cover object-[64%_center]" />
+            <img src={`${import.meta.env.BASE_URL}images/hero-technician.png`} alt="Técnico especializado realizando manutenção em ar-condicionado split" className="h-full w-full object-cover object-[64%_center]" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#071d49]/30 via-transparent to-cyan-300/10" />
             <Snowflake className="absolute -right-8 -top-8 size-44 text-white/15" strokeWidth={1} aria-hidden="true" />
             <div className="air-line air-line-1" /><div className="air-line air-line-2" /><div className="air-line air-line-3" />
